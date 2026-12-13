@@ -40,6 +40,13 @@ open "snapapp://capture"
 
 Capturing and annotating with arrows, shapes, text, and highlights are free forever with no account required. Optional SnapApp Pro adds blur, solid PII/API-key redaction, numbered steps, and offline Apple Vision OCR as a one-time Lifetime license ($19.99 once; 5-Seat Team Lifetime $149 once) or subscription at [snapapp.im/pricing](https://snapapp.im/pricing). Also available on the [Mac App Store](https://apps.apple.com/app/id6817683799?mt=12&pt=129133584&ct=github-alfred) and Setapp.
 
+## Companion Mac Developer Integrations
+
+- **Homebrew CLI (`snapapp-cli`)**: `brew install founden-bot/tap/snapapp-cli` ([Formula](https://github.com/founden-bot/homebrew-tap/blob/main/Formula/snapapp-cli.rb))
+- **Raycast Script Commands, PopClip, Hammerspoon Spoon & Keyboard Maestro**: [founden-bot/snapapp integrations](https://github.com/founden-bot/snapapp/tree/main/integrations)
+- **27-Tool Verified Mac Screenshot Comparison Matrix**: [snapapp.im/mac-screenshot-apps-compared](https://snapapp.im/mac-screenshot-apps-compared)
+- **Homebrew & Jamf/Kandji MDM Deployment Playbook**: [snapapp.im/guides/homebrew-mdm-deploy-mac-screenshot-app](https://snapapp.im/guides/homebrew-mdm-deploy-mac-screenshot-app)
+
 ## Privacy
 
 The workflow is a handful of short shell scripts you can inspect in [`workflow/`](workflow). It finds SnapApp with Spotlight, opens SnapApp's `snapapp://capture` address or the chosen image with SnapApp, and does nothing else: no network access, no telemetry, no auto-updater, and no compiled binaries.
