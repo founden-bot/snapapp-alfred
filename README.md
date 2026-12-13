@@ -18,7 +18,13 @@ File Action **Open in SnapApp**: select images in Alfred's file navigation and o
 
 ## Requirements
 
-SnapApp, free on the [Mac App Store](https://apps.apple.com/app/id6817683799?mt=12&pt=129133584&ct=github-alfred). The direct download from snapapp.im and the Setapp edition work too. Capturing and annotating are free; SnapApp Pro adds blur, redaction, numbered steps and copying text out of images.
+Install SnapApp (macOS 14+ Sonoma/Sequoia, Apple Silicon & Intel) via:
+
+- **Direct notarized download:** [snapapp.im/download](https://snapapp.im/download)
+- **Homebrew Cask:** `brew tap founden-bot/tap && brew install --cask snapapp`
+- **Mac App Store & Setapp:** [Mac App Store](https://apps.apple.com/app/id6817683799?mt=12&pt=129133584&ct=github-alfred) or Setapp
+
+Capturing and annotating with arrows, shapes, text, and highlights are free forever. Optional SnapApp Pro adds blur, solid PII/API-key redaction, numbered steps, and offline Apple Vision OCR as a one-time Lifetime license ($19.99 once; 5-Seat Team Lifetime $149 once) or subscription at [snapapp.im/pricing](https://snapapp.im/pricing).
 
 ## Privacy
 
