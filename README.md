@@ -1,12 +1,24 @@
 # SnapApp for Alfred
 
-An [Alfred](https://www.alfredapp.com/) workflow for [SnapApp](https://snapapp.im/?utm_source=github&utm_medium=readme&utm_campaign=alfred), the snipping tool for Mac: snip part of the screen and mark it up with arrows, shapes, text and highlights, then copy it.
+An [Alfred](https://www.alfredapp.com/) workflow for [SnapApp](https://snapapp.im/?utm_source=github&utm_medium=readme&utm_campaign=alfred), the native snipping tool for Mac: capture any area with one shortcut and mark it up with arrows, shapes, text, and highlights, then copy or save locally.
 
-## Download
+## Install SnapApp and the Alfred Workflow
 
-[SnapApp.alfredworkflow](https://github.com/founden-bot/snapapp-alfred/releases/latest/download/SnapApp.alfredworkflow): double-click it to add it to Alfred (Alfred 5 with the Powerpack).
+Install the Apple-notarized SnapApp direct build (macOS 14+ Sonoma/Sequoia, Apple Silicon and Intel) with Homebrew Cask, or download the `.dmg` directly at [snapapp.im/download](https://snapapp.im/download):
 
-## What it does
+```bash
+brew tap founden-bot/tap && brew install --cask snapapp
+```
+
+Then download and double-click [SnapApp.alfredworkflow](https://github.com/founden-bot/snapapp-alfred/releases/latest/download/SnapApp.alfredworkflow) to import it into Alfred 5 (Powerpack required):
+
+```bash
+curl -fsSL -o ~/Downloads/SnapApp.alfredworkflow \
+  https://github.com/founden-bot/snapapp-alfred/releases/latest/download/SnapApp.alfredworkflow
+open ~/Downloads/SnapApp.alfredworkflow
+```
+
+## Alfred Keywords and Actions
 
 | Keyword | Action |
 | --- | --- |
@@ -14,21 +26,23 @@ An [Alfred](https://www.alfredapp.com/) workflow for [SnapApp](https://snapapp.i
 | `snaplatest` | Annotate Latest Screenshot: opens the newest screenshot from your macOS screenshot folder. |
 | `snapclip` | Annotate Clipboard Image: opens the image you copied. |
 
-File Action **Open in SnapApp**: select images in Alfred's file navigation and open them in SnapApp.
+File Action **Open in SnapApp**: select images in Alfred's file navigation and open them directly in SnapApp.
 
-## Requirements
+## URL Scheme Usage
 
-Install SnapApp (macOS 14+ Sonoma/Sequoia, Apple Silicon & Intel) via:
+You can also trigger SnapApp capture directly from any shell script, shortcut, or automation tool:
 
-- **Direct notarized download:** [snapapp.im/download](https://snapapp.im/download)
-- **Homebrew Cask:** `brew tap founden-bot/tap && brew install --cask snapapp`
-- **Mac App Store & Setapp:** [Mac App Store](https://apps.apple.com/app/id6817683799?mt=12&pt=129133584&ct=github-alfred) or Setapp
+```bash
+open "snapapp://capture"
+```
 
-Capturing and annotating with arrows, shapes, text, and highlights are free forever. Optional SnapApp Pro adds blur, solid PII/API-key redaction, numbered steps, and offline Apple Vision OCR as a one-time Lifetime license ($19.99 once; 5-Seat Team Lifetime $149 once) or subscription at [snapapp.im/pricing](https://snapapp.im/pricing).
+## Pricing and Licensing
+
+Capturing and annotating with arrows, shapes, text, and highlights are free forever with no account required. Optional SnapApp Pro adds blur, solid PII/API-key redaction, numbered steps, and offline Apple Vision OCR as a one-time Lifetime license ($19.99 once; 5-Seat Team Lifetime $149 once) or subscription at [snapapp.im/pricing](https://snapapp.im/pricing). Also available on the [Mac App Store](https://apps.apple.com/app/id6817683799?mt=12&pt=129133584&ct=github-alfred) and Setapp.
 
 ## Privacy
 
-The workflow is a handful of short shell scripts you can read in [`workflow/`](workflow). It finds SnapApp with Spotlight, opens SnapApp's `snapapp://capture` address or the chosen image with SnapApp, and does nothing else: no network access, no telemetry, no auto-updater, no compiled binaries.
+The workflow is a handful of short shell scripts you can inspect in [`workflow/`](workflow). It finds SnapApp with Spotlight, opens SnapApp's `snapapp://capture` address or the chosen image with SnapApp, and does nothing else: no network access, no telemetry, no auto-updater, and no compiled binaries.
 
 ## License
 
