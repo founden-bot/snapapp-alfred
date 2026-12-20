@@ -4,7 +4,7 @@ An [Alfred](https://www.alfredapp.com/) workflow for [SnapApp](https://snapapp.i
 
 ## Install SnapApp and the Alfred Workflow
 
-Install the Apple-notarized SnapApp direct build (macOS 14+ Sonoma/Sequoia, Apple Silicon and Intel) with Homebrew Cask, or download the `.dmg` directly at [snapapp.im/download](https://snapapp.im/download):
+Install the Apple-notarized SnapApp direct build (macOS 14+ Sonoma/Sequoia, Apple Silicon and Intel) with Homebrew Cask, or download the `.dmg` directly at [snapapp.im/download](https://snapapp.im/download?utm_source=github&utm_medium=readme&utm_campaign=mac-screenshot&utm_content=alfred).
 
 ```bash
 brew tap founden-bot/tap && brew install --cask snapapp
@@ -38,11 +38,12 @@ open "snapapp://capture"
 
 ## Pricing and Licensing
 
-Capturing and annotating with arrows, shapes, text, and highlights are free forever with no account required. Optional SnapApp Pro adds blur, solid PII/API-key redaction, numbered steps, and offline Apple Vision OCR as a one-time Lifetime license ($19.99 once; 5-Seat Team Lifetime $149 once) or subscription at [snapapp.im/pricing](https://snapapp.im/pricing). Also available on the [Mac App Store](https://apps.apple.com/app/id6817683799?mt=12&pt=129133584&ct=github-alfred) and Setapp.
+Capturing and annotating with arrows, shapes, text, and highlights are free forever with no account required. Optional SnapApp Pro adds blur, solid PII/API-key redaction, numbered steps, and offline Apple Vision OCR as a one-time Lifetime license ($19.99 once; 5-Seat Team Lifetime $149 once) or subscription at [snapapp.im/pricing](https://snapapp.im/pricing). Also available on the [Mac App Store](https://apps.apple.com/app/id6817683799?mt=12&pt=129133584&ct=github-alfred).
 
 ## Companion Mac Developer Integrations
 
 - **Homebrew CLI (`snapapp-cli`)**: `brew install founden-bot/tap/snapapp-cli` ([Formula](https://github.com/founden-bot/homebrew-tap/blob/main/Formula/snapapp-cli.rb))
+- [**SnapApp for Raycast**](https://www.raycast.com/snapapp/snapapp) offers **Capture Area**, **Annotate Clipboard Image**, **Annotate Latest Screenshot** and **Open Selected Images in SnapApp**.
 - **Raycast Script Commands, PopClip, Hammerspoon Spoon & Keyboard Maestro**: [founden-bot/snapapp integrations](https://github.com/founden-bot/snapapp/tree/main/integrations)
 - **27-Tool Verified Mac Screenshot Comparison Matrix**: [snapapp.im/mac-screenshot-apps-compared](https://snapapp.im/mac-screenshot-apps-compared)
 - **Homebrew & Jamf/Kandji MDM Deployment Playbook**: [snapapp.im/guides/homebrew-mdm-deploy-mac-screenshot-app](https://snapapp.im/guides/homebrew-mdm-deploy-mac-screenshot-app)
