@@ -38,7 +38,7 @@ open "snapapp://capture"
 
 ## Pricing and Licensing
 
-Capturing and annotating with arrows, shapes, text, and highlights are free forever with no account required. Optional SnapApp Pro adds blur, solid PII/API-key redaction, numbered steps, and offline Apple Vision OCR as a one-time Lifetime license ($19.99 once; 5-Seat Team Lifetime $149 once) or subscription at [snapapp.im/pricing](https://snapapp.im/pricing). Also available on the [Mac App Store](https://apps.apple.com/app/id6817683799?mt=12&pt=129133584&ct=github-alfred).
+Capturing and annotating with arrows, shapes, text, and highlights are free forever with no account required. Optional SnapApp Pro adds blur, solid PII/API-key redaction, numbered steps, and offline Apple Vision OCR as a one-time Lifetime license ($19.99 once; 5 Macs for a team $79 once) or subscription at [snapapp.im/pricing](https://snapapp.im/pricing). Also available on the [Mac App Store](https://apps.apple.com/app/id6817683799?mt=12&pt=129133584&ct=github-alfred).
 
 ## Companion Mac Developer Integrations
 
