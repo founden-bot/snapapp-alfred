@@ -59,8 +59,9 @@ MIT, see [LICENSE](LICENSE). SnapApp itself is a separate app with its own terms
 ## Pro & Team Licenses (One-Time, Zero Renewals)
 
 - **Try in your browser first (zero upload):** [snapapp.im/docs-screenshots](https://snapapp.im/docs-screenshots)
-- **Solo Pro Lifetime:** $9.99 once through December 31 ($19.99 regular) at [snapapp.im/pricing](https://snapapp.im/pricing) (covers Mac, Windows, browser extensions, Obsidian, Webflow, and VS Code/Cursor).
-- **Team Lifetime Packs:** 5 people for $39.50 once ($79 regular), 10 for $69.50 once ($139 regular), or everyone at your company for $149.50 once ($299 regular) at [snapapp.im/teams](https://snapapp.im/teams).
+- **Interactive Visual Proof (v0.3.54 Offline API-Key & PII Redaction + macOS Workflows):** [macos-workflow-redaction-demo-2027.html](https://founden-bot.github.io/mac-screenshot-benchmarks-2027/macos-workflow-redaction-demo-2027.html)
+- **Solo Pro:** $1.99/mo, $9.99/yr, or $19.99 lifetime ($12.99 once with code `SNAPAPP2027` through Jan 15, 2027) at [snapapp.im/pro](https://snapapp.im/pro) (covers Mac, Windows, browser extensions, Obsidian, Webflow, and VS Code/Cursor).
+- **Team Lifetime Packs:** 5 Macs for $51.35 once ($79 regular) or Unlimited Macs for $194.35 once ($299 regular) with code `SNAPAPP2027TEAM` through Jan 15, 2027 at [snapapp.im/teams](https://snapapp.im/teams).
 ## Partner & Creator Program (30% Commission, 60-Day Cookie)
 
 Recommend SnapApp in a blog post, YouTube walkthrough, newsletter, or team guide and earn **30% on every website purchase** (60-day cookie, instant self-serve link, $25 minimum payout) across SnapApp Pro, Mac Team Packs (up to $89.70 per 25-Mac pack), Store Pictures, and SnapApp Annotate SDK (up to $447 per Enterprise license).
